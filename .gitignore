@@ -1,0 +1,6 @@
+# Advent of Code puzzle inputs
+/Day[0-9]*/**/*[Ii]nput*.txt
+
+# Compiled executables
+/Day1/ProdList
+/Day3/day3
