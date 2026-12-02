@@ -1,6 +1,48 @@
 # Advent of Code puzzle inputs
 /Day[0-9]*/**/*[Ii]nput*.txt
 
-# Compiled executables
+# JetBrains, VS Code, and Visual Studio
+.idea/
+*.iml
+.vscode/
+.vs/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+*.egg-info/
+
+# C and C++ build directories and generated files
+build/
 /Day1/ProdList
 /Day3/day3
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+cmake_install.cmake
+compile_commands.json
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.dSYM/
+*.exe
+
+# Rust
+target/
+
+# OS metadata
+.DS_Store
+Thumbs.db

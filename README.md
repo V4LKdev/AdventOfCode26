@@ -1,0 +1,1 @@
+My Attempts in various languages to solving the Advent of Code 2026 Challenges each day
