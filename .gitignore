@@ -3,6 +3,7 @@
 
 # JetBrains, VS Code, and Visual Studio
 .idea/
+.run/
 *.iml
 .vscode/
 .vs/
